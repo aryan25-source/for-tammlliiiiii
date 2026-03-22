@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #ffdee9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+#card {
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 5px solid #fff;
+}
+
+h1 { 
+    color: #ff7495; 
+    font-size: 1.8rem; 
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+.btn-container { 
+    display: flex; 
+    justify-content: center; 
+    gap: 20px; 
+    height: 60px;
+    position: relative;
+}
+
+button { 
+    padding: 12px 35px; 
+    border-radius: 15px; 
+    border: none; 
+    cursor: pointer; 
+    font-weight: bold; 
+    font-size: 1.1rem;
+    transition: transform 0.2s;
+}
+
+#yesBtn { 
+    background: #ff85a2; 
+    color: white; 
+    box-shadow: 0 4px 15px rgba(255, 133, 162, 0.3);
+}
+
+#yesBtn:hover { transform: scale(1.1); }
+
+#noBtn { 
+    background: #eee; 
+    color: #888; 
+    z-index: 1000;
+}
+
+.msg-box { 
+    color: #ff4d6d; 
+    font-weight: bold; 
+    font-size: 1.4rem; 
+    line-height: 1.5;
+    padding: 10px;
+}
